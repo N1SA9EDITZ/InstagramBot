@@ -1,5 +1,5 @@
 {
-  "name": "instagrambot",
+  "name": "KuRuMi-v3-instaBot",
   "version": "1.1.1",
   "main": "index.js",
   "scripts": {
@@ -8,15 +8,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sheikhtamimlover/InstagramBot.git"
+    "url": "git+https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot.git"
   },
   "author": "Sheikh Tamim",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/sheikhtamimlover/InstagramBot/issues"
+    "url": "https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/issues"
   },
-  "homepage": "https://github.com/sheikhtamimlover/InstagramBot#readme",
-  "description": "InstagramBot by Sheikh Tamim",
+  "homepage": "https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot#readme",
+  "description": "KuRuMi-v3-instaBot by N1SA9EDITZ",
   "dependencies": {
     "axios": "^1.13.2",
     "chance": "^1.1.13",
