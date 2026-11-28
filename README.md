@@ -12,7 +12,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/N1SA9EDITZ/KuRuMi-V3-InstaBot?style=social)](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot)
 [![GitHub watchers](https://img.shields.io/github/watchers/N1SA9EDITZ/KuRuMi-V3-InstaBot?style=social)](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot)
 
-[📥 Download](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/archive/refs/heads/main.zip) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/N1SA9EDITZ/KuRuMi-V3_InstaBot/issues) • [💡 Request Feature](https://github.com/N1SA9EDITZ/KuRuMi-V3_InstaBot/issues)
+[📥 Download](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/archive/refs/heads/main.zip) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/issues) • [💡 Request Feature](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/issues)
 
 </div>
 
