@@ -1,7 +1,7 @@
 const path = require('path');
 const fs = require('fs');
 
-global.ST = {
+global.KuRuMiV3 = {
   commands: new Map(),
   events: new Map(),
   onReply: new Map(),
@@ -28,18 +28,18 @@ const { colors } = require('./func/colors.js');
 const log = require('./logger/log.js');
 const config = require('./config.json');
 
-global.ST.colors = colors;
-global.ST.log = log;
-global.ST.config = config;
-global.ST.adminUIDs = config.adminUIDs || [];
-global.ST.botName = config.botName || 'InstagramBot';
-global.ST.prefix = config.prefix || '/';
+global.KuRuMiV3.colors = colors;
+global.KuRuMiV3.log = log;
+global.KuRuMiV3.config = config;
+global.KuRuMiV3.adminUIDs = config.adminUIDs || [];
+global.KuRuMiV3.botName = config.botName || 'InstagramBot';
+global.KuRuMiV3.prefix = config.prefix || '-';
 
 const login = require('./bot/login/login.js');
 const loadData = require('./bot/loadData.js');
 const utils = require('./utils.js');
 
-global.ST.utils = utils;
+global.KuRuMiV3.utils = utils;
 global.utils = utils;
 
 async function main() {
@@ -48,9 +48,9 @@ async function main() {
     
     const { client, realtime, api } = await login();
     
-    global.ST.client = client;
-    global.ST.realtime = realtime;
-    global.ST.api = api;
+    global.KuRuMiV3.client = client;
+    global.KuRuMiV3.realtime = realtime;
+    global.KuRuMiV3.api = api;
     
     await loadData();
     
@@ -85,9 +85,9 @@ async function main() {
       });
     }
     
-    log.success('BOT', `${global.ST.botName} is now running!`);
-    log.info('BOT', `Prefix: ${global.ST.prefix}`);
-    log.info('BOT', `Commands: ${global.ST.commands.size} | Events: ${global.ST.events.size}`);
+    log.success('BOT', `${global.KuRuMiV3.botName} is now running!`);
+    log.info('BOT', `Prefix: ${global.KuRuMiV3.prefix}`);
+    log.info('BOT', `Commands: ${global.KuRuMiV3.commands.size} | Events: ${global.KuRuMiV3.events.size}`);
     
   } catch (error) {
     log.error('STARTUP', error.message);
