@@ -523,7 +523,7 @@ await api.sendText(event.threadID, "Message text");
 ### Project Structure
 
 ```
-InstagramBot/
+KuRuMi-V3-InstaBot/
 ├── bot/
 │   ├── handler/
 │   │   └── handlerEvents.js    # Message and event handlers
