@@ -8,11 +8,11 @@
 
 **A powerful realtime Instagram Direct Message automation bot with command system, event handlers, and cookie-based authentication**
 
-[![GitHub stars](https://img.shields.io/github/stars/sheikhtamimlover/InstagramBot?style=social)](https://github.com/sheikhtamimlover/InstagramBot)
-[![GitHub forks](https://img.shields.io/github/forks/sheikhtamimlover/InstagramBot?style=social)](https://github.com/sheikhtamimlover/InstagramBot)
-[![GitHub watchers](https://img.shields.io/github/watchers/sheikhtamimlover/InstagramBot?style=social)](https://github.com/sheikhtamimlover/InstagramBot)
+[![GitHub stars](https://img.shields.io/github/stars/N1SA9EDITZ/KuRuMi-V3-InstaBot?style=social)](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot)
+[![GitHub forks](https://img.shields.io/github/forks/N1SA9EDITZ/KuRuMi-V3-InstaBot?style=social)](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot)
+[![GitHub watchers](https://img.shields.io/github/watchers/N1SA9EDITZ/KuRuMi-V3-InstaBot?style=social)](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot)
 
-[📥 Download](https://github.com/sheikhtamimlover/InstagramBot/archive/refs/heads/main.zip) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/sheikhtamimlover/InstagramBot/issues) • [💡 Request Feature](https://github.com/sheikhtamimlover/InstagramBot/issues)
+[📥 Download](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/archive/refs/heads/main.zip) • [📖 Documentation](#) • [🐛 Report Bug](https://github.com/N1SA9EDITZ/KuRuMi-V3_InstaBot/issues) • [💡 Request Feature](https://github.com/N1SA9EDITZ/KuRuMi-V3_InstaBot/issues)
 
 </div>
 
@@ -73,14 +73,14 @@
 ### Quick Install
 
 ```bash
-git clone https://github.com/sheikhtamimlover/InstagramBot.git && cp -r InstagramBot/. . && rm -rf InstagramBot
+git clone https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot.git && cp -r KuRuMi-V3-InstaBot/. . && rm -rf KuRuMi-V3-InstaBot
 ```
 
 ### Manual Installation
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/sheikhtamimlover/InstagramBot.git
+git clone https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot.git
 cd InstagramBot
 ```
 
@@ -99,7 +99,7 @@ npm install
 
 5. **Run the bot:**
 ```bash
-node ST.js
+node KuRuMi.js
 ```
 
 ---
@@ -113,7 +113,7 @@ Edit `config.json` to customize your bot:
 ```json
 {
   "botName": "InstagramBot",
-  "prefix": "/",
+  "prefix": "-",
   "adminNames": ["Admin"],
   "adminUIDs": ["21841921822", "76537414627"],
   "dmWork": true,
@@ -284,7 +284,7 @@ module.exports = {
     name: "ping",
     aliases: ["p", "latency"],
     version: "1.0",
-    author: "ST | InstagramBot",
+    author: "N1SA9 | InstagramBot",
     countDown: 3,
     role: 0,
     shortDescription: "Check bot latency",
@@ -315,7 +315,7 @@ module.exports = {
     await message.reply("Please reply to this message");
     
     // Register reply handler
-    global.ST.onReply.set(event.messageID, {
+    global.KuRuMiV3.onReply.set(event.messageID, {
       commandName: "example",
       author: event.senderID,
       threadID: event.threadID,
@@ -343,7 +343,7 @@ module.exports = {
     const sent = await message.reply("React to this message!");
     
     // Register reaction handler
-    global.ST.onReaction.set(sent.messageID, {
+    global.kuRuMiV3.onReaction.set(sent.messageID, {
       commandName: "react",
       author: event.senderID
     });
@@ -420,7 +420,7 @@ module.exports = {
   config: {
     name: "welcome",
     version: "1.2",
-    author: "ST | InstagramBot",
+    author: "N1SA9 | InstagramBot",
     eventType: ["member_add", "participant_join", "action_log"],
     description: "Welcome new members to the thread"
   },
@@ -540,7 +540,7 @@ InstagramBot/
 ├── session/                   # Session files
 ├── config.json               # Configuration file
 ├── cookie.json               # Cookie file (create this)
-└── ST.js                     # Main entry point
+└── KuRuMi.js                     # Main entry point
 ```
 
 ### Adding New Commands
@@ -579,7 +579,7 @@ module.exports = {
     name: "echo",
     aliases: ["say"],
     version: "1.0",
-    author: "ST",
+    author: "N1SA9",
     countDown: 2,
     role: 0,
     shortDescription: "Echo your message",
@@ -605,7 +605,7 @@ module.exports = {
     name: "userinfo",
     aliases: ["ui", "whois"],
     version: "1.0",
-    author: "ST",
+    author: "N1SA9",
     countDown: 5,
     role: 0,
     shortDescription: "Get user information",
@@ -639,7 +639,7 @@ module.exports = {
   config: {
     name: "messageLogger",
     version: "1.0",
-    author: "ST",
+    author: "N1SA9",
     eventType: ["message_live"],
     description: "Log all messages"
   },
@@ -747,9 +747,9 @@ This project is licensed under the ISC License.
 
 **Sheikh Tamim**
 
-- 📧 Email: [tamimsheikh142@gmail.com](mailto:tamimsheikh142@gmail.com)
-- 📷 Instagram: [@sheikh.tamim_lover](https://instagram.com/sheikh.tamim_lover)
-- 🐙 GitHub: [@sheikhtamimlover](https://github.com/sheikhtamimlover)
+- 📧 Email: [nisaneditz@gmail.com](mailto:nisaneditz@gmail.com)
+- 📷 Instagram: [@sheikh.tamim_lover](https://instagram.com/mdnisanofficial)
+- 🐙 GitHub: [@sheikhtamimlover](https://github.com/N1SA9EDITZ)
 
 ---
 
@@ -769,8 +769,8 @@ This bot is for educational purposes only. Use at your own risk. The authors are
 
 ## 📞 Support
 
-- 🐛 [Report Issues](https://github.com/sheikhtamimlover/InstagramBot/issues)
-- 💬 [Discussions](https://github.com/sheikhtamimlover/InstagramBot/discussions)
+- 🐛 [Report Issues](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/issues)
+- 💬 [Discussions](https://github.com/N1SA9EDITZ/KuRuMi-V3-InstaBot/discussions)
 - 📧 Email: tamimsheikh142@gmail.com
 
 ---
